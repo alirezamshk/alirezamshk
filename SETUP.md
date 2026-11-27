@@ -1,30 +1,31 @@
-# Setup — how to publish this profile
+# Setup — how this profile works
 
-1. **Put your photo** in `assets/photo.jpg` (square crop works best — 800×800 or larger).
-   Then regenerate the cards:
-   ```
-   python3 generate.py
-   ```
-   (No third-party packages needed. If the photo is missing, cards render without it.)
+## Files
 
-2. **Create the special repo** on GitHub: a **public** repo named exactly `alirezamshk`.
-   Add the profile photo as your GitHub avatar in Settings → Profile (optional but recommended).
+- `config.json` — all card text (title, role, since year, host, focus, stack,
+  languages, contact). Edit → `python3 generate.py` → commit & push.
+- `assets/photo.jpg` — the headshot (600×600).
+- `tools/make_ascii.swift` — macOS helper: background removal via Apple Vision
+  + ASCII portrait. Run after replacing the photo:
+  ```
+  swift tools/make_ascii.swift assets/photo.jpg assets/ascii.txt
+  ```
+- `generate.py` — renders `assets/dark_mode.svg` + `assets/light_mode.svg`
+  (stdlib Python only).
+- `update_stats.py` — pulls live stats via the GitHub GraphQL API (stdlib only)
+  and re-runs the generator. Needs `GH_TOKEN`; in Actions the default
+  `GITHUB_TOKEN` is used automatically.
+- `.github/workflows/update.yml` — daily cron + every push; commits refreshed
+  SVGs.
 
-3. **Push** from this folder:
-   ```
-   cd ~/alirezamshk-profile
-   git init -b main
-   git add -A
-   git commit -m "feat: profile README with generated cards"
-   git remote add origin git@github.com:alirezamshk/alirezamshk.git
-   git push -u origin main
-   ```
+## Local rebuild
 
-4. **Verify the Action**: repo → Actions → "Update profile stats" → run it manually
-   (Run workflow). It fetches live stats via GraphQL and commits refreshed SVGs.
-   `GITHUB_TOKEN` is used automatically — no secrets to configure.
+```
+python3 generate.py
+```
 
-## Editing content
+## Manual full refresh (local)
 
-Everything on the card lives in `config.json`: name, role, since year, focus,
-stack, languages, colors. Edit → `python3 generate.py` → commit & push.
+```
+GH_TOKEN=<your-pat> python3 update_stats.py
+```

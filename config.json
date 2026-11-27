@@ -1,51 +1,35 @@
 {
-  "name": "Alireza",
+  "title": "alireza@mshk",
   "handle": "alirezamshk",
   "role": "Network & Infrastructure Engineer",
-  "since": "2000",
+  "since": 2000,
   "host": "Independent",
-  "focus": "Network automation \u00b7 VPN & tunneling \u00b7 MikroTik",
-  "tagline": "Building resilient tunnels and networks that just work.",
-  "stack": [
-    "RouterOS",
-    "WireGuard",
-    "Docker",
-    "Linux"
-  ],
-  "languages": [
-    "JavaScript",
-    "Shell",
-    "RouterOS Script",
-    "HTML"
-  ],
-  "portrait": "assets/photo.jpg",
-  "contact": "https://github.com/alirezamshk",
+  "base": "",
+  "focus": "Network automation, VPN & tunneling, MikroTik",
+  "stack": ["RouterOS", "WireGuard", "Docker", "Linux"],
+  "languages": ["JavaScript", "Shell", "RouterOS Script", "HTML"],
+  "contact": {
+    "GitHub": "@alirezamshk"
+  },
+  "ascii": "assets/ascii.txt",
   "themes": {
     "dark": {
-      "out": "assets/card-dark.svg",
-      "bg1": "#0d1117",
-      "bg2": "#161b22",
-      "border": "#30363d",
-      "text": "#e6edf3",
-      "muted": "#8b949e",
-      "accent": "#58a6ff",
-      "pill": "#21262d"
+      "out": "assets/dark_mode.svg",
+      "bg": "#14161d",
+      "border": "#2a2e39",
+      "text": "#adbac7",
+      "muted": "#5c6672",
+      "accent": "#e2a336",
+      "section": "#9aa7b5"
     },
     "light": {
-      "out": "assets/card-light.svg",
-      "bg1": "#ffffff",
-      "bg2": "#f6f8fa",
-      "border": "#d0d7de",
-      "text": "#1f2328",
-      "muted": "#656d76",
-      "accent": "#0969da",
-      "pill": "#eef1f4"
+      "out": "assets/light_mode.svg",
+      "bg": "#f6f2ea",
+      "border": "#d8d0c2",
+      "text": "#3d4450",
+      "muted": "#9aa0a8",
+      "accent": "#b0700a",
+      "section": "#5a626e"
     }
-  },
-  "langColors": {
-    "JavaScript": "#f1e05a",
-    "Shell": "#89e051",
-    "RouterOS Script": "#58a6ff",
-    "HTML": "#e34c26"
   }
 }

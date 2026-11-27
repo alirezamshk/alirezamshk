@@ -1,0 +1,51 @@
+{
+  "name": "Alireza",
+  "handle": "alirezamshk",
+  "role": "Network & Infrastructure Engineer",
+  "since": "2000",
+  "host": "Independent",
+  "focus": "Network automation \u00b7 VPN & tunneling \u00b7 MikroTik",
+  "tagline": "Building resilient tunnels and networks that just work.",
+  "stack": [
+    "RouterOS",
+    "WireGuard",
+    "Docker",
+    "Linux"
+  ],
+  "languages": [
+    "JavaScript",
+    "Shell",
+    "RouterOS Script",
+    "HTML"
+  ],
+  "portrait": "assets/photo.jpg",
+  "contact": "https://github.com/alirezamshk",
+  "themes": {
+    "dark": {
+      "out": "assets/card-dark.svg",
+      "bg1": "#0d1117",
+      "bg2": "#161b22",
+      "border": "#30363d",
+      "text": "#e6edf3",
+      "muted": "#8b949e",
+      "accent": "#58a6ff",
+      "pill": "#21262d"
+    },
+    "light": {
+      "out": "assets/card-light.svg",
+      "bg1": "#ffffff",
+      "bg2": "#f6f8fa",
+      "border": "#d0d7de",
+      "text": "#1f2328",
+      "muted": "#656d76",
+      "accent": "#0969da",
+      "pill": "#eef1f4"
+    }
+  },
+  "langColors": {
+    "JavaScript": "#f1e05a",
+    "Shell": "#89e051",
+    "RouterOS Script": "#58a6ff",
+    "HTML": "#e34c26"
+  }
+}
